@@ -1,0 +1,8 @@
+node_modules/
+target/
+build/
+*.log
+*.class
+*.jar
+*.zip
+.env
